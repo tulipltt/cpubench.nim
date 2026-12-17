@@ -1,5 +1,5 @@
 [tools]
-nim = "2.4.2"
+nim = "2.4.4"
 upx = "latest"
 
 [tasks.install-langserver]
